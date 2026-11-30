@@ -11,7 +11,7 @@ export default defineCountry({
   title: 'Vaccines for Ghana 2026: Yellow Fever Entry Rule, Malaria',
   description: `Vaccines for Ghana in 2026: yellow fever certificate for every traveler from 9 months, hepatitis A, B and typhoid, malaria tablets for the whole country.`,
   h1: 'Vaccines for Ghana',
-  intro: 'The checker on top is set on Ghana: it shows the certificate rule, the CDC list and the published price of each shot, and adding a second country changes nothing at the Ghanaian border.',
+  intro: 'The checker below is set on Ghana: it shows the certificate rule, the CDC list and the published price of each shot, and adding a second country changes nothing at the Ghanaian border.',
   resume: `Ghana asks every arriving traveler aged 9 months or older for a yellow fever certificate, whatever the route, and CDC also recommends the vaccine for all travelers 9 months or older; in October 2026 CDC added a Level 2 travel notice for yellow fever in Ghana. Hepatitis A, typhoid and hepatitis B are on the CDC list for most travelers, and the hepatitis B line is unusually broad: it covers unvaccinated travelers of all ages, not only those under 60. Meningococcal vaccine is listed for the meningitis belt areas during the dry season, roughly December to June. CDC places all of Ghana, Accra included, in the malaria transmission area and advises prescription tablets for the whole country. At US county health departments, the yellow fever shot has a median price of ${K.usd(yf.median)}, hepatitis A ${K.usd(ha.median)} a dose, the typhoid shot ${K.usd(ty.median)} and hepatitis B ${K.usd(hb.median)} a dose. The four together, with visit fees, come to ${K.usd(full.median)} at the median.`,
   body: (h) => `
 <h2>A certificate at the door, for everyone</h2>

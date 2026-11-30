@@ -11,7 +11,7 @@ export default defineCountry({
   title: 'Vaccines for Vietnam 2026: Hepatitis B, JE, Malaria Map',
   description: `Vaccines for Vietnam in 2026: CDC lists hepatitis A, typhoid and hepatitis B for most travelers, JE for some, no yellow fever rule, malaria by province.`,
   h1: 'Vaccines for Vietnam',
-  intro: 'The checker above starts on Vietnam: change the departure date, your age or the next country to see how the CDC list, the dose timing and the prices move.',
+  intro: 'The checker below starts on Vietnam: change the departure date, your age or the next country to see how the CDC list, the dose timing and the prices move.',
   resume: `CDC lists three travel vaccines for most travelers to Vietnam: hepatitis A, typhoid and hepatitis B, and for Vietnam the hepatitis B line covers unvaccinated travelers of all ages, with no cutoff at 60. Measles (MMR) and the other routine vaccines come first. Japanese encephalitis is for some travelers, rabies is to be discussed with a clinician, and chikungunya vaccination is generally not recommended. Vietnam has no yellow fever entry requirement at all, so even a trip that starts in Brazil or Kenya needs no certificate at Vietnamese immigration, and CDC does not recommend the vaccine. Malaria is limited to rural areas: none in Hanoi, Ho Chi Minh City, Da Nang, Hai Phong, Nha Trang or Quy Nhon, and no tablets advised in the Mekong and Red River Deltas. At US county health departments the median self-pay price is ${K.usd(ha.median)} a dose for hepatitis A, ${K.usd(ty.median)} for the typhoid shot and ${K.usd(hb.median)} a dose for two dose hepatitis B, or ${K.usd(trio.median)} for the three series with visit fees.`,
   body: (h) => `
 <h2>Hepatitis B: why Vietnam lists it for every age</h2>

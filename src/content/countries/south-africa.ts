@@ -10,7 +10,7 @@ export default defineCountry({
   title: 'Vaccines for South Africa 2026: Kruger Malaria, Transit Rule',
   description: `Vaccines for South Africa in 2026: hepatitis A and B on the CDC list, typhoid to consider, malaria in Kruger and the northeast, yellow fever by route.`,
   h1: 'Vaccines for South Africa',
-  intro: 'The checker above opens on South Africa: add Zambia, Uganda or Kenya to the route and watch the yellow fever certificate appear at the South African border.',
+  intro: 'The checker below opens on South Africa: add Zambia, Uganda or Kenya to the route and watch the yellow fever certificate appear at the South African border.',
   resume: `South Africa has one of the shorter CDC lists in Africa. Hepatitis A is listed for unvaccinated travelers aged 1 year or older and hepatitis B for unvaccinated travelers under 60; typhoid is in the "consider" group, for rural areas with poor sanitation, stays of a month or more, or visits to friends and relatives. Yellow fever vaccine is not recommended for the country, and a direct flight from the United States needs no certificate, but South Africa requires one from travelers 1 year or older arriving from countries with yellow fever risk, including airport transits or layovers of more than 12 hours there. Malaria tablets are advised only for Kruger National Park, uMkhanyakude in KwaZulu-Natal, Mopani and Vhembe in Limpopo and Ehlanzeni in Mpumalanga; Cape Town, Johannesburg and the Garden Route are outside the areas CDC lists. Cholera vaccine is not recommended. The median US county price is ${K.usd(ha.median)} a dose of hepatitis A, ${K.usd(hb.median)} a dose of hepatitis B and ${K.usd(ty.median)} for the typhoid shot.`,
   body: (h) => `
 <h2>A shorter list than its neighbors</h2>

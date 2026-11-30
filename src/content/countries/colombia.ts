@@ -11,7 +11,7 @@ export default defineCountry({
   title: 'Vaccines for Colombia 2026: Yellow Fever at Entry, Malaria',
   description: `Vaccines for Colombia in 2026: yellow fever certificate for all arrivals from age 1, CDC advice by city, hepatitis A and B, malaria below 1,700 m, prices.`,
   h1: 'Vaccines for Colombia',
-  intro: 'The checker at the top is set on Colombia: it applies the entry rule CDC reports, then the CDC list, the malaria areas and the price of each shot for the route you enter.',
+  intro: 'The checker below is set on Colombia: it applies the entry rule CDC reports, then the CDC list, the malaria areas and the price of each shot for the route you enter.',
   resume: `Colombia stands out on this list because CDC reports a yellow fever certificate requirement for all arriving travelers aged 1 year or older, with a reminder that entry rules can change and that embassies confirm them; CDC also posted a Level 2 yellow fever notice for Colombia in September 2026. CDC recommends the vaccine for travelers 9 months or older to most of the country, calls it generally not recommended for travel limited to Barranquilla, Cali, Cartagena or Medellín, and not recommended for travel limited to Bogotá, areas above 2,300 meters, or San Andrés and Providencia. Hepatitis A and, for unvaccinated travelers under 60, hepatitis B are listed for most travelers; typhoid is to consider. Malaria tablets are advised for areas below 1,700 meters, not for Bogotá, Cartagena or Medellín. At US county health departments, the yellow fever shot has a median price of ${K.usd(yf.median)}, and with both hepatitis A doses and visit fees the pair comes to ${K.usd(set.median)}.`,
   body: (h) => `
 <h2>The entry rule: every arriving traveler</h2>

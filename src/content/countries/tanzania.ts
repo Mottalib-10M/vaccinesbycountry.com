@@ -11,7 +11,7 @@ export default defineCountry({
   title: 'Vaccines for Tanzania 2026: Certificate Rule, Malaria, Polio',
   description: `Vaccines for Tanzania in 2026: yellow fever generally not recommended but required on some routes, malaria below 1,800 m, polio booster, cholera, US prices.`,
   h1: 'Vaccines for Tanzania',
-  intro: 'The checker at the top shows Tanzania with the CDC list; put Kenya or another country before it and the yellow fever line switches from not needed to required.',
+  intro: 'The checker below shows Tanzania with the CDC list; put Kenya or another country before it and the yellow fever line switches from not needed to required.',
   resume: `CDC lists hepatitis A, typhoid and, for unvaccinated travelers younger than 60, hepatitis B for most travelers to Tanzania, on top of routine vaccines with MMR. Yellow fever vaccine is generally not recommended for Tanzania itself, yet Tanzania requires a certificate from travelers aged 1 year or older who arrive from a country with yellow fever risk, and CDC states that airport transits or layovers of more than 12 hours in such a country count. A direct flight from the United States needs no certificate; a safari that starts in Kenya, or a long connection in Addis Ababa, can. Poliovirus has been identified in Tanzania in the past year, so CDC says fully vaccinated adults may receive a single lifetime polio booster. Cholera transmission is widespread and the vaccine may be considered. Malaria tablets are advised for all areas below 1,800 meters. The median US county price is ${K.usd(yf.median)} for yellow fever, ${K.usd(ipv.median)} for the polio booster and ${K.usd(ha.median)} a dose of hepatitis A.`,
   body: (h) => `
 <h2>A vaccine CDC does not push, a border that may ask for it</h2>

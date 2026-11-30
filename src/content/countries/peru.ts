@@ -10,7 +10,7 @@ export default defineCountry({
   title: 'Vaccines for Peru 2026: Machu Picchu, Amazon, Yellow Fever',
   description: `Vaccines for Peru in 2026: yellow fever and malaria advice for the Amazon, not for Lima, Cusco or Machu Picchu, plus hepatitis A and B and the US prices.`,
   h1: 'Vaccines for Peru',
-  intro: 'The trip checker above opens on Peru: add Brazil, Bolivia or Ecuador after it and see the CDC list, the yellow fever line and the malaria areas for the whole route.',
+  intro: 'The trip checker below opens on Peru: add Brazil, Bolivia or Ecuador after it and see the CDC list, the yellow fever line and the malaria areas for the whole route.',
   resume: `For Peru, CDC lists hepatitis A and, for unvaccinated travelers younger than 60, hepatitis B for most travelers, with routine vaccines up to date; typhoid is to consider for rural areas, long stays and visits to family. Yellow fever vaccine is recommended for travelers aged 9 months or older going to areas below 2,300 meters in the Amazon regions (Amazonas, Cusco, Huánuco, Junín, Loreto, Madre de Dios, Pasco, Puno, San Martín, Ucayali) and designated parts of seven others. It is not recommended for travel limited to Lima, the city of Cusco, the Inca Trail and Machu Picchu, and generally not recommended for Tumbes and parts of the far northwest. Peru asks no certificate at entry. Malaria tablets are advised for areas below 2,500 meters east of the Andes, Iquitos and Puerto Maldonado included, and not for Lima, Cusco, Machu Picchu, Lake Titicaca or the central and southern coast. The median US county price is ${K.usd(yf.median)} for the yellow fever shot and ${K.usd(ha.median)} a dose for hepatitis A.`,
   body: (h) => `
 <h2>Peru is a question of altitude</h2>

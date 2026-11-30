@@ -11,7 +11,7 @@ export default defineCountry({
   title: 'Vaccines for Kenya 2026: Yellow Fever by County, Malaria',
   description: `Vaccines for Kenya in 2026: hepatitis A and typhoid for most travelers, yellow fever outside Nairobi and the coast counties, malaria below 2,500 m, US prices.`,
   h1: 'Vaccines for Kenya',
-  intro: 'The trip checker above is already set on Kenya: add Tanzania or Uganda after it to see how the yellow fever rule and the CDC list change along the route.',
+  intro: 'The trip checker below is already set on Kenya: add Tanzania or Uganda after it to see how the yellow fever rule and the CDC list change along the route.',
   resume: `For Kenya, CDC lists hepatitis A, typhoid and, for unvaccinated travelers under 60, hepatitis B for most travelers, with routine vaccines such as MMR up to date. Yellow fever vaccine is recommended for travelers aged 9 months or older, except that CDC calls it generally not recommended for travel limited to the city of Nairobi, to Mandera, Wajir and Garissa, or to the coast counties of Kilifi (Malindi), Kwale, Lamu, Mombasa and Tana River; Taita-Taveta is not part of that exception. Kenya asks no certificate on a direct flight from the United States, but does from travelers 1 year or older arriving from a country with yellow fever risk, and Kenya itself counts as such a country at the next border. Malaria tablets are advised for all areas below 2,500 meters, game parks included, with only central Nairobi left to bite precautions. At US county health departments, the median price is ${K.usd(yf.median)} for the yellow fever shot, ${K.usd(ha.median)} a dose of hepatitis A and ${K.usd(ty.median)} for the typhoid shot.`,
   body: (h) => `
 <h2>Where CDC draws the yellow fever line in Kenya</h2>

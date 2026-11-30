@@ -11,7 +11,7 @@ export default defineCountry({
   title: 'Vaccines for Brazil 2026: Yellow Fever States, Malaria, Cost',
   description: `Vaccines for Brazil in 2026: yellow fever for Rio, São Paulo, Brasília and Iguaçu Falls but not Fortaleza or Recife, hepatitis A and B, Amazon malaria, prices.`,
   h1: 'Vaccines for Brazil',
-  intro: 'The checker above is preset on Brazil: list the cities or the next country of the trip, and it returns the CDC list, the yellow fever line and the price of each shot.',
+  intro: 'The checker below is preset on Brazil: list the cities or the next country of the trip, and it returns the CDC list, the yellow fever line and the price of each shot.',
   resume: `For Brazil, CDC lists hepatitis A and, for unvaccinated travelers younger than 60, hepatitis B for most travelers; typhoid is a vaccine to consider for rural areas, stays of a month or more and visits to family. Yellow fever vaccine is recommended for travelers aged 9 months or older going to most of the country: the states of the Amazon, the center west and the south, Distrito Federal with Brasília, Rio de Janeiro and São Paulo with their cities and coastal islands, designated areas of Bahia, and Iguaçu Falls. It is not recommended for travel limited to the areas not listed, Fortaleza and Recife among them. Brazil asks no certificate at entry, but some next borders do: the Dominican Republic for travelers coming from four Brazilian states, Costa Rica from anywhere in Brazil. Malaria tablets are advised for the Amazon states, not for Rio, São Paulo, Brasília or Iguaçu Falls. The median US county price is ${K.usd(yf.median)} for yellow fever and ${K.usd(ha.median)} a dose for hepatitis A.`,
   body: (h) => `
 <h2>A recommendation that reaches the big cities</h2>

@@ -10,7 +10,7 @@ export default defineCountry({
   title: 'Vaccines for Mexico 2026: Hepatitis A, Typhoid, Malaria Map',
   description: `Vaccines for Mexico in 2026: hepatitis A, typhoid and hepatitis B for most travelers, no yellow fever rule, malaria in Campeche, Chiapas and south Chihuahua.`,
   h1: 'Vaccines for Mexico',
-  intro: 'The checker at the top is set on Mexico with the CDC list, the malaria states and the published US price of each shot; add a second country if the trip continues south.',
+  intro: 'The checker below is set on Mexico with the CDC list, the malaria states and the published US price of each shot; add a second country if the trip continues south.',
   resume: `For Mexico, CDC lists hepatitis A, typhoid and, for unvaccinated travelers younger than 60, hepatitis B for most travelers, with routine vaccines such as MMR checked before departure. Yellow fever plays no part: CDC does not recommend the vaccine and Mexico asks no certificate. Malaria tablets are advised only for Campeche, Chiapas and the southern part of Chihuahua state; Oaxaca, Sinaloa, Sonora and Tabasco have rare cases with bite precautions only, and CDC reports no transmission along the US and Mexico border. All infections there are P. vivax and no drug resistance is reported, so CDC lists six drugs, chloroquine and primaquine among them. Rabies and chikungunya are in the consider group, the latter for stays of six months or more. At US county health departments, a dose of hepatitis A has a median price of ${K.usd(ha.median)} and the typhoid shot ${K.usd(ty.median)}; both hepatitis A doses and the typhoid shot, with visit fees, come to ${K.usd(pair.median)} at the median.`,
   body: (h) => `
 <h2>A list built around food and water</h2>
