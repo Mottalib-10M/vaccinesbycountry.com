@@ -1,13 +1,16 @@
 /** Shared pieces of the calculators: result card, breakdown rows, toggles, share link. */
 import { useState, type ReactNode } from 'react';
 
-export function ResultCard({ label, value, sub, children }: { label: string; value: string; sub?: ReactNode; children?: ReactNode }) {
-  return (
-    <div data-resultat aria-live="polite" className="rounded-lg border border-accent-200 bg-accent-50 p-4 sm:p-5">
+/** `wide` : carte sur toute la largeur, chiffre à gauche et détail à droite sur ordinateur. */
+export function ResultCard({ label, value, sub, children, className = '', wide = false }: { label: string; value: string; sub?: ReactNode; children?: ReactNode; className?: string; wide?: boolean }) {
+  const head = <>
       <p className="text-sm font-medium text-navy-700">{label}</p>
       <p className="tabular-nums mt-1 font-serif text-[2.4rem] font-bold leading-tight text-navy-900">{value}</p>
       {sub && <p className="mt-1 text-sm text-navy-700">{sub}</p>}
-      {children}
+    </>;
+  return (
+    <div data-resultat aria-live="polite" className={`rounded-lg border border-accent-200 bg-accent-50 p-4 sm:p-5 ${wide ? 'lg:grid lg:grid-cols-2 lg:gap-x-8' : ''} ${className}`}>
+      {wide ? <><div>{head}</div><div className="min-w-0">{children}</div></> : <>{head}{children}</>}
     </div>
   );
 }

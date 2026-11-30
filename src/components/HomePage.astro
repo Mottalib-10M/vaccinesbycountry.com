@@ -29,11 +29,13 @@ const sheet = SHEET.map(({ id, g }) => { const sc = K.sched(id); const p = K.pri
 const yfAll = K.yfAll();
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} sources={sources}>
+  <Fragment slot="bandeau">
   <header class="mb-4">
     <h1 class="font-serif text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
     <p class="mt-2 text-base text-navy-700 sm:text-lg">{x.intro}</p>
   </header>
   <div data-outil data-chrome><Tool kind="trip" idPrefix="home" /></div>
+  </Fragment>
   <p class="mt-3 text-sm text-navy-600">CDC destination pages read {K.day(K.CDC_DATE)} · {K.num(K.dests.length)} destinations · {K.num(K.fees.length)} public price lists · no form, no booking · <a href={route('method', lang)} class="underline">Method</a> · <a href={route('about', lang)} class="underline">Publisher</a> · updated <time datetime={LAST_UPDATED}>{K.day(LAST_UPDATED)}</time></p>
   <p class="mt-3 text-navy-800">{VALUE}</p>
   <Clamp text={x.resume} lang={lang} id="clamp-home" class="my-8" />

@@ -12,8 +12,8 @@ const title = 'Travel Vaccines by Country 2026: Who Publishes This Site';
 const description = `Travel vaccines by country, published by Radif Partners from CDC pages for ${K.dests.length} destinations and public price lists: no clinic, no booking, no form, no fee.`;
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <header slot="bandeau" class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">About Vaccines by Country</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>About Vaccines by Country</h1>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why this site exists</h2>
     <p>Preparing a trip means reading one CDC page per country, then the entry rules of each border, then guessing how early to start and what it will cost. The pages that explain vaccines rarely do the arithmetic, and the clinics that do it rarely publish a price before an appointment. This site puts the steps together for a whole route.</p>

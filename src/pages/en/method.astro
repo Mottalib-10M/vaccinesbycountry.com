@@ -20,8 +20,8 @@ const of = K.fee('orange-ca');
 const ap = K.tablets('atovaquone-proguanil', 10);
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'Method and sources', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Method and sources', path }])]} breadcrumbs={[{ label: 'Method and sources' }]}>
+  <header slot="bandeau" class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">Method and sources</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Method and sources</h1>
     <p><strong>Every vaccine line, border rule and malaria area on this site comes from CDC's Travelers' Health pages, read on {K.day(K.CDC_DATE)}; every price comes from a list a public body publishes, with its link and date.</strong> One script reads the sources, a second turns them into the data every page and calculator uses, and both run again each month.</p>
     <p>{VALUE}</p>
     <h2>1. CDC destination pages</h2>

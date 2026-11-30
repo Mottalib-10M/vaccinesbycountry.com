@@ -9,8 +9,8 @@ const path = route('contact', lang);
 const description = 'Write to Vaccines by Country about a price list, a CDC change or an entry rule that moved. E-mail only: no booking, no clinic referral, nothing passed on.';
 ---
 <PageLayout title="Contact Vaccines by Country: report a price or rule change" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header slot="bandeau" class="mb-6"><h1 class="text-3xl font-bold md:text-4xl">Contact</h1></header>
   <div class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Contact</h1>
     <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form, no phone line and no appointment desk: the site books nothing and keeps no list of travelers.</p>
     <h2>Messages that help</h2>
     <ul>

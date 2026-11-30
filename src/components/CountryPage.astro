@@ -37,12 +37,14 @@ const esc = (x: string) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const sources = [{ name: `CDC Travelers' Health: ${d.name} (page last reviewed ${d.reviewed ? K.day(d.reviewed) : 'undated'})`, url: d.url }, { name: SOURCES.yb_yellow_fever.label, url: SOURCES.yb_yellow_fever.url }, { name: SOURCES.yb_malaria.label, url: SOURCES.yb_malaria.url }];
 ---
 <PageLayout title={def.title} description={def.description} lang={lang} jsonLd={jsonLd} faqs={def.faqs} related={related} sources={sources} breadcrumbs={[{ label: 'Countries' }, { label: d.name }]}>
-  <article class="min-w-0">
+  <Fragment slot="bandeau">
     <header class="mb-4">
       <h1 class="font-serif text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{def.h1}</h1>
       <p class="mt-2 text-base text-navy-700 sm:text-lg">{def.intro}</p>
     </header>
     <div data-outil data-chrome class="mb-4"><Tool kind="trip" arg={{ s1: def.slug, ...(def.toolArg ?? {}) }} idPrefix={`c-${def.slug}`} /></div>
+  </Fragment>
+  <article class="min-w-0">
     <p class="mb-6 text-sm text-navy-600">{ui.reviewedBy} <a href={route('about', lang)} class="underline hover:text-navy-900">{AUTHOR_NAME}</a> · <a href={route('method', lang)} class="underline hover:text-navy-900">{label('method')}</a> · CDC page reviewed {d.reviewed ? K.day(d.reviewed) : 'undated'}, read {K.day(K.CDC_DATE)}</p>
     <Clamp text={def.resume} lang={lang} id={`clamp-${def.slug}`} class="mb-8" />
     <Body html={def.body(helpers())} path={path} />

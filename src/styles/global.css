@@ -42,6 +42,9 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   main :not(.overflow-x-auto) > table { display: block; }
   .tableau-defile { box-shadow: inset -14px 0 12px -12px rgb(0 0 0 / .3); }
   .tableau-defile.fin { box-shadow: none; }
+  [data-indice-defilement]::before { content: attr(data-indice-defilement); display: block; position: sticky; left: 0; width: max-content; margin-bottom: .15rem; font-size: .8rem; line-height: 1.25; color: #475569; }
+  /* l'indice prend la place de la marge haute : il reste collé à son tableau */
+  main table[data-indice-defilement], main .overflow-x-auto[data-indice-defilement] { margin-top: .75rem; }
 }
 
 /* Aide d'un champ (RECETTE §10.3) : dans une rangée à deux champs, si le voisin de droite n'a pas
@@ -97,18 +100,24 @@ header nav[aria-label] { background:#0A3161 !important; border-bottom:5px solid 
 header nav[aria-label] > div > a, header nav[aria-label] > div > a span, header nav[aria-label] .nav-dropdown-trigger, #mobile-menu-toggle, header nav[aria-label] a:not(#mobile-menu a):not(.nav-dropdown-panel a), header nav[aria-label] button:not(#mobile-menu button) { color:#fff !important; }
 header nav[aria-label] a[class*="border"]:not(#mobile-menu a) { border-color:rgba(255,255,255,.75) !important; }
 header nav[aria-label] img { background:#fff; border-radius:8px; padding:2px; }
+/* Bouton du menu survolé ou ouvert : voile clair sous le texte blanc (hover d'origine = blanc sur blanc). */
+header nav[aria-label] .nav-dropdown-trigger:is(:hover,:focus-visible,[aria-expanded="true"]), header nav[aria-label] > div > div > a:hover { background:rgba(255,255,255,.14) !important; }
 header nav[aria-label] .nav-dropdown-panel, #mobile-menu { background:#fff !important; }
 header nav[aria-label] .nav-dropdown-panel a, #mobile-menu a, #mobile-menu button, #mobile-menu span { color:#0F172A !important; }
 /* Bandeau héros pleine largeur dans la couleur forte */
-main header:has(> h1) { background:#0A3161 !important; box-shadow:0 0 0 100vmax #0A3161; clip-path:inset(-3rem -100vmax 0 -100vmax); margin-bottom:0 !important; padding-top:1.25rem !important; padding-bottom:1.5rem !important; border:0 !important; }
+/* Un seul conteneur peint (recette « bandeau unique », 2026-11-30) : [data-bandeau] porte fil d'Ariane, titre et simulateur ; ses blocs ne peignent plus rien. */
+main [data-bandeau] { background:#0A3161; }
+main [data-bandeau] nav[aria-label] :is(a,span,li) { color:#fff !important; }
+main [data-bandeau] nav[aria-label] a { text-decoration:underline; text-decoration-color:rgba(255,255,255,.6); text-underline-offset:3px; }
+main header:has(> h1) { margin-bottom:0 !important; padding-top:1.25rem !important; padding-bottom:1.5rem !important; border:0 !important; }
 main header:has(> h1) h1, main header:has(> h1) h1 *, main header:has(> h1) p, main header:has(> h1) li, main header:has(> h1) label, main header:has(> h1) small, main header:has(> h1) strong, main header:has(> h1) span:not([class*="bg-"]) { color:#fff !important; }
 main header:has(> h1) h1 { letter-spacing:-0.02em; }
 main header:has(> h1) a { color:#fff !important; text-decoration:underline; text-decoration-color:#FFFFFF; text-decoration-thickness:2px; }
 main header:has(> h1) [class*="bg-"] { color:#0F172A !important; }
-main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) { background:#0A3161 !important; box-shadow:0 0 0 100vmax #0A3161; clip-path:inset(0 -100vmax); margin-top:0 !important; margin-bottom:0 !important; padding-top:.75rem; padding-bottom:.75rem; }
+main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) { margin-top:0 !important; margin-bottom:0 !important; padding-top:.75rem; padding-bottom:.75rem; }
 main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]), main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) *:not(main [class*="bg-"] *):not([class*="bg-"]):not(input):not(select):not(textarea):not(option) { color:#fff !important; }
 main header:has(> h1) ~ :not([data-outil]):has(~ [data-outil]) a { text-decoration:underline; text-decoration-color:#FFFFFF; }
-main [data-outil] { background:#0A3161 !important; box-shadow:0 0 0 100vmax #0A3161; clip-path:inset(0 -100vmax); padding-bottom:2.25rem !important; margin-bottom:2.25rem !important; border:0 !important; }
+main [data-outil] { padding-bottom:2.25rem !important; margin-bottom:0 !important; border:0 !important; }
 main [data-outil] [data-chrome]:not([data-chrome] [data-chrome]), main [data-outil][data-chrome] > * { background:#fff !important; border:0 !important; border-top:6px solid #B31942 !important; border-radius:14px !important; }
 main [data-outil][data-chrome] { padding:0 !important; }
 main [data-outil][data-chrome] > * { padding:1rem; }
@@ -119,7 +128,8 @@ main [data-outil] :is([class*="text-navy-4"],[class*="text-navy-5"],[class*="tex
 /* Chiffres-résultats grands, dans l'accent, sur fond teinté */
 main [aria-live] :is([class*="text-2xl"],[class*="text-3xl"],[class*="text-4xl"]):not([class*="text-white"]), main [data-resultat] :is([class*="text-2xl"],[class*="text-3xl"]) { font-size:2.1rem !important; line-height:1.15 !important; color:#B31942 !important; background:#EEF1F4; border-radius:8px; padding:.05em .3em; }
 /* Sections alternées blanc / teinte */
-main [data-outil] ~ :is(div,section):nth-of-type(odd) { background:#DDE2E9; box-shadow:0 0 0 100vmax #DDE2E9; clip-path:inset(0 -100vmax); padding-top:1.5rem; padding-bottom:1.5rem; }
+/* le simulateur a quitté la colonne (bandeau) : parité des div inversée pour garder la même alternance */
+main:has([data-outil]) [data-bandeau] + div:not(:has(> article)) > :is(div:nth-of-type(even),section:nth-of-type(odd)), main:has([data-outil]) [data-bandeau] + div > article > :is(div:nth-of-type(even),section:nth-of-type(odd)) { background:#DDE2E9; box-shadow:0 0 0 100vmax #DDE2E9; clip-path:inset(0 -100vmax); padding-top:1.5rem; padding-bottom:1.5rem; }
 main .prose h2, main section > h2, main h2.text-2xl { color:#0A3161 !important; border-left:8px solid #B31942; padding-left:.6rem; }
 main h3 { color:#0A3161; }
 main :is(div,section) :is([class*="text-navy-4"],[class*="text-navy-5"],[class*="text-gray-4"],[class*="text-gray-5"],[class*="text-slate-4"],[class*="text-slate-5"]):not([data-outil] *):not(header *):not(main header:has(> h1) *):not(main header:has(> h1)) { color:#334155 !important; }
@@ -152,3 +162,5 @@ main > div:has(> nav ol):has(+ div header > h1) :is(a, span, li):not(#_fil) { co
 main > div:has(> nav ol):has(+ div header > h1) { position:relative; z-index:1; } /* au-dessus de l'ombre du bandeau (clip-path = contexte d'empilement) */
 main > div:has(> nav ol):has(+ div header > h1) a { text-decoration:underline; text-decoration-color:#B31942; text-decoration-thickness:2px; }
 /* === fin de la charte du pays === */
+/* Résultat à côté du tableau détaillé (SpecTool) : il reste en vue pendant qu'on lit le tableau ; seulement sur un écran assez haut pour la carte entière. */
+@media (min-width: 1024px) and (min-height: 700px) { .resultat-collant { position: sticky; top: 5.5rem; } }

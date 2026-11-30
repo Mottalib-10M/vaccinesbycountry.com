@@ -48,7 +48,10 @@ async function get(url, { json = false } = {}) {
 
 // ---------- HTML helpers (no dependency: the CDC markup is regular) ----------
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', ge: '≥', le: '≤', deg: '°', eacute: 'é', ccedil: 'ç', ocirc: 'ô', iacute: 'í', aacute: 'á', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', egrave: 'è', atilde: 'ã', otilde: 'õ', acirc: 'â', ecirc: 'ê', uuml: 'ü', ouml: 'ö', auml: 'ä' };
-const decode = (s) => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : ENT[e.toLowerCase()] ?? m);
+// Lettre accentuée nommée (« &igrave; » dans « Bình Phước », page Vietnam du CDC, 2026-11-30) : lettre + diacritique combinant, recomposée.
+const DIA = { acute: '\u0301', grave: '\u0300', circ: '\u0302', uml: '\u0308', tilde: '\u0303', cedil: '\u0327', ring: '\u030A' };
+const accent = (e) => { const m = /^([a-z])(acute|grave|circ|uml|tilde|cedil|ring)$/i.exec(e); return m ? (m[1] + DIA[m[2]]).normalize('NFC') : undefined; };
+const decode = (s) => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : ENT[e.toLowerCase()] ?? accent(e) ?? m);
 /** Block-aware text: paragraphs and list items become separate lines. */
 function text(html) {
   return decode(html
