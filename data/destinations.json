@@ -2,7 +2,7 @@
  "source": "CDC Travelers' Health, destination pages (wwwnc.cdc.gov/travel/destinations)",
  "source_url": "https://wwwnc.cdc.gov/travel/destinations/list",
  "licence": "Public domain (U.S. federal government work). CDC asks for attribution, a non-endorsement disclaimer, no change to substantive content, and a note that the material is available free on cdc.gov: https://www.cdc.gov/other/agencymaterials.html",
- "retrieved_at": "2026-11-01",
+ "retrieved_at": "2026-12-02",
  "count": 242,
  "destinations": [
   {
@@ -269,7 +269,7 @@
    "slug": "algeria",
    "name": "Algeria",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/algeria",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -695,7 +695,7 @@
    "slug": "angola",
    "name": "Angola",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/angola",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -2097,12 +2097,12 @@
    "slug": "bangladesh",
    "name": "Bangladesh",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -2143,8 +2143,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the division of Chittagong (last case reported 9-12 months ago)",
-      "in Bangladesh. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to the division of Chittagong (last case reported in the past 3 months) in Bangladesh. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -2724,7 +2723,7 @@
    "slug": "benin",
    "name": "Benin",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -3116,12 +3115,12 @@
    "slug": "bolivia",
    "name": "Bolivia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-10-02",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -4138,8 +4137,14 @@
    "slug": "burkina-faso",
    "name": "Burkina Faso",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-09",
    "notices": [
+    {
+     "level": 2,
+     "title": "Yellow Fever in Burkina Faso, Côte d’Ivoire, and Ghana",
+     "date": "2026-11-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -4464,7 +4469,7 @@
    "slug": "burundi",
    "name": "Burundi",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burundi",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 1,
@@ -4497,8 +4502,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the divisions of Bujumbura (last case reported in the past 3 months) and Burunga (last case reported 3-6 months ago)",
-      "in Burundi. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to the divisions of Bujumbura (last case reported in the past 3 months) and Burunga (last case reported in the past 3 months) in Burundi. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -4718,12 +4722,12 @@
    "slug": "cambodia",
    "name": "Cambodia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cambodia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -4896,7 +4900,7 @@
    "slug": "cameroon",
    "name": "Cameroon",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cameroon",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 2,
@@ -4942,8 +4946,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the region of Far North (last case reported in the past 3 months)",
-      "in Cameroon. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to the regions of East (last case reported in the past 3 months), Far North (last case reported in the past 3 months), and North (last case reported in the past 3 months) in Cameroon. Cholera is rare in travelers but can be severe. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -5479,7 +5482,7 @@
    "slug": "central-african-republic",
    "name": "Central African Republic",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/central-african-republic",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 2,
@@ -5518,8 +5521,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to Bangui (last case reported in the past 3 months)",
-      "in the Central African Republic. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to Bangui (last case reported 3-6 months ago) in the Central African Republic. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -5648,13 +5650,19 @@
    "slug": "chad",
    "name": "Chad",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
      "date": "2026-09-23",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+    },
+    {
+     "level": 1,
+     "title": "Global Dengue",
+     "date": "2026-11-10",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
      "level": 1,
@@ -5700,8 +5708,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the province of Guéra (last case reported 6-9 months ago), Lac (last case reported in the past 3 months), Hadjer Lamis (last case reported 6-9 months ago), N’Djamena (last case reported in the past 3 months), Ouaddaï (last case reported 6-9 months ago), and Sila (last case reported 6-9 months ago)",
-      "in Chad. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to the province of Guéra (last case reported 9-12 months ago), Lac (last case reported in the past 3 months), Hadjer Lamis (last case reported 3-6 months ago), N’Djamena (last case reported 3-6 months ago), Ouaddaï (last case reported 9-12 months ago), and Sila (last case reported 9-12 months ago) in Chad. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -6304,18 +6311,18 @@
    "slug": "colombia",
    "name": "Colombia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/colombia",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 2,
      "title": "Yellow Fever in Colombia",
-     "date": "2026-09-18",
+     "date": "2026-10-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-colombia"
     },
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -6618,7 +6625,7 @@
    "slug": "congo",
    "name": "Congo, Republic of the",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/congo",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 1,
@@ -6658,8 +6665,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the departments of Brazzaville (last case reported 9-12 months ago), Congo-Oubangui (last case reported 3-6 months ago), Gamboma (last case reported 3-6 months ago), Impfondo (last case reported 3-6 months ago), Likouala (last case reported in the past 3 months), Nkeni-Alima (last case reported 3-6 months ago), and Plateaux (last case reported in the past 3 months)",
-      "in the Congo. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to the departments of Brazzaville (last case reported 3-6 months ago), Congo-Oubangui (last case reported 3-6 months ago), Likouala (last case reported 3-6 months ago), Nkeni-Alima (last case reported 3-6 months ago), Plateaux (last case reported 3-6 months ago), and Sangha (last case reported 3-6 months ago) in the Congo. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -6876,7 +6882,7 @@
    "slug": "costa-rica",
    "name": "Costa Rica",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/costa-rica",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-09-18",
    "notices": [
     {
      "level": 2,
@@ -6889,12 +6895,6 @@
      "title": "Hepatitis A in Costa Rica",
      "date": "2026-09-18",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/hepatitis-a-costa-rica"
-    },
-    {
-     "level": 1,
-     "title": "Global Dengue",
-     "date": "2026-09-03",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
      "level": 1,
@@ -7072,8 +7072,14 @@
    "slug": "ivory-coast",
    "name": "Côte d'Ivoire",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ivory-coast",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-09",
    "notices": [
+    {
+     "level": 2,
+     "title": "Yellow Fever in Burkina Faso, Côte d’Ivoire, and Ghana",
+     "date": "2026-11-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
+    },
     {
      "level": 2,
      "title": "Global Polio",
@@ -7353,12 +7359,12 @@
    "slug": "cuba",
    "name": "Cuba",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cuba",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-10-02",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -7776,7 +7782,7 @@
    "slug": "democratic-republic-of-congo",
    "name": "Democratic Republic of the Congo",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/democratic-republic-of-congo",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 4,
@@ -8077,7 +8083,7 @@
    "slug": "djibouti",
    "name": "Djibouti",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/djibouti",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -8725,12 +8731,12 @@
    "slug": "ecuador",
    "name": "Ecuador",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ecuador",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-10-02",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -9118,7 +9124,7 @@
    "slug": "united-kingdom",
    "name": "United Kingdom",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-kingdom",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -9786,7 +9792,7 @@
    "slug": "ethiopia",
    "name": "Ethiopia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -11037,7 +11043,7 @@
    "slug": "germany",
    "name": "Germany",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/germany",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -11154,12 +11160,12 @@
    "slug": "ghana",
    "name": "Ghana",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ghana",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-09",
    "notices": [
     {
      "level": 2,
-     "title": "Yellow Fever in Ghana",
-     "date": "2026-10-16",
+     "title": "Yellow Fever in Burkina Faso, Côte d’Ivoire, and Ghana",
+     "date": "2026-11-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
     },
     {
@@ -11200,11 +11206,9 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the regions of Ashanti (last case reported 9-12 months ago), Central (last case reported 9-12 months ago), Greater Accra (last case reported 9-12 months ago), Northern (last case reported 9-12 months ago), and Western (last case reported 9-12 months ago)",
-      "in Ghana. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
-      "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
+      "There is no longer active cholera transmission and vaccine is not recommended."
      ],
-     "level": "consider"
+     "level": "notRecommended"
     },
     "hepA": {
      "label": "Hepatitis A",
@@ -12886,8 +12890,14 @@
    "slug": "honduras",
    "name": "Honduras",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/honduras",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-25",
    "notices": [
+    {
+     "level": 2,
+     "title": "Chikungunya in Honduras",
+     "date": "2026-11-25",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-honduras"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -14051,7 +14061,7 @@
    "slug": "israel",
    "name": "Israel, the West Bank and Gaza",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/israel",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -14625,19 +14635,19 @@
    "slug": "kenya",
    "name": "Kenya",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
+    {
+     "level": 1,
+     "title": "Global Dengue",
+     "date": "2026-11-10",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
+    },
     {
      "level": 1,
      "title": "Ebola Bundibugyo Virus Disease in Kenya",
      "date": "2026-10-19",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
-    },
-    {
-     "level": 1,
-     "title": "Global Dengue",
-     "date": "2026-10-02",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
      "level": 1,
@@ -14677,8 +14687,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the counties of Garissa (last case reported in the past 3 months), Migori (last case reported 6-9 months ago), Mombasa (last case reported 9-12 months ago), Nairobi (last case reported 9-12 months ago), Narok (last case reported 9-12 months ago), and Turkana (last case reported 9-12 months ago)",
-      "in Kenya. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to the counties of Garissa (last case reported 3-6 months ago), Migori (last case reported 9-12 months ago), Nairobi (last case reported in the past 3 months), and Narok (last case reported 9-12 months ago) in Kenya. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -15227,7 +15236,7 @@
    "slug": "laos",
    "name": "Laos",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -16645,7 +16654,7 @@
    "slug": "malawi",
    "name": "Malawi",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -16817,12 +16826,12 @@
    "slug": "malaysia",
    "name": "Malaysia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malaysia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -16998,12 +17007,6 @@
    "notices": [
     {
      "level": 1,
-     "title": "Global Dengue",
-     "date": "2026-09-03",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
-    },
-    {
-     "level": 1,
      "title": "Global Measles",
      "date": "2025-05-28",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
@@ -17114,7 +17117,7 @@
    "slug": "mali",
    "name": "Mali",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -17385,12 +17388,12 @@
    "slug": "marshall-islands",
    "name": "Marshall Islands",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/marshall-islands",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -19062,7 +19065,7 @@
    "slug": "namibia",
    "name": "Namibia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/namibia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 2,
@@ -19101,8 +19104,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to Kunene (last case reported 6-9 months ago) and Otozondjupa (last case reported 3-6 months ago)",
-      "in Namibia. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to Kunene (last case reported 9-12 months ago) and Otozondjupa (last case reported 6-9 months ago) in Namibia. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -19972,7 +19974,7 @@
    "slug": "niger",
    "name": "Niger",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/niger",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -20017,11 +20019,9 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to the divisions of Tahoua (last case reported in the past 3 months) and Zinder (last case reported in the past 3 months)",
-      "in Niger. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
-      "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
+      "There is no longer active cholera transmission and vaccine is not recommended."
      ],
-     "level": "consider"
+     "level": "notRecommended"
     },
     "hepA": {
      "label": "Hepatitis A",
@@ -20149,7 +20149,7 @@
    "slug": "nigeria",
    "name": "Nigeria",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -21120,7 +21120,7 @@
    "slug": "pakistan",
    "name": "Pakistan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -21410,12 +21410,18 @@
    "slug": "panama",
    "name": "Panama",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/panama",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-17",
    "notices": [
+    {
+     "level": 2,
+     "title": "Malaria in Panama",
+     "date": "2026-11-17",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-panama"
+    },
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-10-02",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -21577,7 +21583,7 @@
    "slug": "papua-new-guinea",
    "name": "Papua New Guinea",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/papua-new-guinea",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -21875,8 +21881,14 @@
    "slug": "peru",
    "name": "Peru",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/peru",
-   "reviewed": "2026-10-01",
+   "reviewed": "2026-11-10",
    "notices": [
+    {
+     "level": 1,
+     "title": "Global Dengue",
+     "date": "2026-11-10",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -24571,8 +24583,14 @@
    "slug": "senegal",
    "name": "Senegal",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
+    {
+     "level": 1,
+     "title": "Multidrug-Resistant Typhoid Fever in Senegal",
+     "date": "2026-11-18",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/mdr-typhoid-senegal"
+    },
     {
      "level": 1,
      "title": "Diphtheria in Sub-Saharan Africa",
@@ -25764,7 +25782,7 @@
    "slug": "somalia",
    "name": "Somalia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/somalia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -26374,8 +26392,14 @@
    "slug": "south-sudan",
    "name": "South Sudan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-sudan",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-25",
    "notices": [
+    {
+     "level": 2,
+     "title": "Yellow Fever in the Republic of South Sudan",
+     "date": "2026-11-25",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan"
+    },
     {
      "level": 2,
      "title": "Global Polio",
@@ -26639,12 +26663,6 @@
    "notices": [
     {
      "level": 1,
-     "title": "Global Dengue",
-     "date": "2026-09-03",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
-    },
-    {
-     "level": 1,
      "title": "Global Measles",
      "date": "2025-05-28",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/measles-globe"
@@ -26770,7 +26788,7 @@
    "slug": "sudan",
    "name": "Sudan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -27639,7 +27657,7 @@
    "slug": "tanzania",
    "name": "Tanzania",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 2,
@@ -27678,7 +27696,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Active cholera transmission is widespread in Tanzania. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to Dodoma (last case reported 9-12 months ago), Katavi (last case reported in the past 3 months), Kigoma (last case reported 9-12 months ago), Mara (last case reported 9-12 months ago), Mbeya (last case reported 9-12 months ago), Mtwara (last case reported 9-12 months ago), Mwanza (last case reported 9-12 months ago), Rukwa (last case reported 9-12 months ago), Ruvuma (last case reported 9-12 months ago), Shinyanga (last case reported 9-12 months ago), and Songwe (last case reported 9-12 months ago) in Tanzania. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
@@ -28218,7 +28236,7 @@
    "slug": "togo",
    "name": "Togo",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -29014,7 +29032,7 @@
    "slug": "uganda",
    "name": "Uganda",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/uganda",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-08-28",
    "notices": [
     {
      "level": 2,
@@ -29053,11 +29071,9 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to Adjumani (last case reported 9-12 months ago) and Amuru (last case reported 9-12 months ago)",
-      "in Uganda. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
-      "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
+      "There is no longer active cholera transmission and vaccine is not recommended."
      ],
-     "level": "consider"
+     "level": "notRecommended"
     },
     "hepA": {
      "label": "Hepatitis A",
@@ -29503,12 +29519,12 @@
    "slug": "vanuatu",
    "name": "Vanuatu",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -29647,7 +29663,7 @@
    "slug": "venezuela",
    "name": "Venezuela",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-11-17",
    "notices": [
     {
      "level": 1,
@@ -29805,12 +29821,12 @@
    "slug": "vietnam",
    "name": "Vietnam",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vietnam",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-10",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-09-03",
+     "date": "2026-11-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -30085,19 +30101,13 @@
    "slug": "yemen",
    "name": "Yemen",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
      "date": "2026-09-23",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
-    },
-    {
-     "level": 2,
-     "title": "Malaria in Yemen",
-     "date": "2026-06-11",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level2/malaria-yemen"
     },
     {
      "level": 1,
@@ -30259,7 +30269,7 @@
    "slug": "zambia",
    "name": "Zambia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zambia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-09-23",
    "notices": [
     {
      "level": 2,
@@ -30426,7 +30436,7 @@
    "slug": "zimbabwe",
    "name": "Zimbabwe",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zimbabwe",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-11-18",
    "notices": [
     {
      "level": 1,
@@ -30459,8 +30469,7 @@
     "cholera": {
      "label": "Cholera",
      "text": [
-      "Areas of active cholera transmission are localized to Manicaland (last case reported in the past 3 months), Mashonaland Central (last case reported 6-9 months ago), Mashonaland East (last case reported 9-12 months ago), and Midlands (last case reported in the past 3 months)",
-      "in Zimbabwe. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
+      "Areas of active cholera transmission are localized to Manicaland (last case reported 3-6 months ago), Mashonaland Central (last case reported 9-12 months ago), and Midlands (last case reported 3-6 months ago) in Zimbabwe. Cholera is rare in travelers. Certain factors may increase the risk of getting cholera or having severe disease (more information). Avoiding unsafe food and water and washing your hands can also help prevent cholera.",
       "Vaccination may be considered for children and adults who are traveling to areas of active cholera transmission."
      ],
      "level": "consider"
