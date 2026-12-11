@@ -1,9 +1,9 @@
 {
  "source": "CDC Adult Vaccine Price List (CDC Vaccine Price Lists, Vaccines for Children program pages)",
- "source_url": "https://www.cdc.gov/vaccines-for-children/media/pdfs/2026/09/Adult-Vaccine-Price-List-10-01-26.pdf",
- "list_date": "2026-10-01",
+ "source_url": "https://www.cdc.gov/vaccines-for-children/media/pdfs/2026/11/Adult-Vaccine-Price-List-12-01-26.pdf",
+ "list_date": "2026-12-01",
  "contract_end": "2027-06-30",
- "retrieved_at": "2026-10-24",
+ "retrieved_at": "2026-12-11",
  "licence": "Public domain (U.S. federal government work), attribution to CDC: https://www.cdc.gov/other/agencymaterials.html",
  "note": "Private sector cost per dose = manufacturer list price to private buyers, vaccine only, before any clinic administration or visit fee. CDC cost = federal contract price (includes federal excise tax). Not on the list: yellow fever, typhoid, rabies, Japanese encephalitis, cholera, chikungunya, tick-borne encephalitis.",
  "items": [

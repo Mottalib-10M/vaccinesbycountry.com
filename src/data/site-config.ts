@@ -8,7 +8,8 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-10-24';
+/** Date du dernier commit qui touche src/, data/ ou public/data/ (scripts/date-maj.mjs, MASTERFACTORY IV.8.2). */
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of travel vaccine checklists and cost estimates built from CDC destination advice and the fee schedules of US public health departments"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners reads the CDC Travelers' Health page of every destination, the yellow fever entry rule each country applies, and the self-pay price lists that county health departments publish, then turns a whole itinerary into one list: what CDC recommends, which certificate a border asks for given where you arrive from, when to start each series, and what the shots and malaria tablets cost before you book anything. Each line names its source and date. The site sells no vaccine, books no appointment, asks for no contact details and gives no personal medical advice: the list is something to take to a doctor or pharmacist."};

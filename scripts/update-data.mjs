@@ -259,7 +259,11 @@ async function pricelist() {
   try {
     const html = await get('https://www.cdc.gov/vaccines-for-children/php/price-list/index.html');
     const pdf = html.match(/Adult-Vaccine-Price-List-[0-9-]+\.pdf/)?.[0];
-    if (pdf && !cur.source_url.endsWith(pdf)) console.warn(`! New CDC adult price list published: ${pdf} (current: ${cur.source_url}). Update data/cdc-adult-price-list.json by hand.`);
+    if (pdf && !cur.source_url.endsWith(pdf)) {
+      // Fail the weekly run so a new list shows up in `gh run list` instead of passing green (audit 2026-12-10).
+      console.warn(`::warning::New CDC adult price list published: ${pdf} (current: ${cur.source_url}). Update data/cdc-adult-price-list.json by hand.`);
+      process.exitCode = 1;
+    }
     else console.log('CDC adult price list unchanged');
   } catch (e) { console.warn('! CDC price list page not reachable from this machine (cdc.gov blocks some clients):', e.message); }
 }

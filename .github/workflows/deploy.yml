@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # scripts/date-maj.mjs lit la date du dernier commit de contenu
 
       - uses: actions/setup-node@v4
         with:
@@ -52,9 +54,6 @@ jobs:
       - name: Tests
         run: npx vitest run
 
-      - name: Build
-        run: npm run build
-
       - name: Commit the refreshed data
         if: github.event_name != 'push'
         run: |
@@ -62,6 +61,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/destinations.json data/nadac-antimalarials.json data/cdc-adult-price-list.json src/data/dest.json
           git diff --cached --quiet || (git commit -m "Données CDC et NADAC relues le $(date -u +%F)" && git push)
+
+      - name: Build
+        run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:
