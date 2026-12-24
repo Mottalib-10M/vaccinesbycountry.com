@@ -3,6 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { getTool, TOOL_KINDS } from '../src/lib/tool-specs';
 import { DESTS, sched, priceOf, expand } from '../src/lib/data';
 import { yellowFeverForTrip } from '../src/lib/engine/itinerary';
+import params from '../src/data/params-2026.json';
+import priceList from '../data/cdc-adult-price-list.json';
 import type { ToolOut, V } from '../src/lib/tool-types';
 
 const bad = /NaN|undefined|null|\[object Object\]|Infinity/;
@@ -76,6 +78,16 @@ describe('tools', () => {
     const all = DESTS.filter((d) => d.yf?.[1] === 'all');
     expect(all.length).toBeGreaterThan(5);
     for (const d of all) expect(yellowFeverForTrip([expand(d)], null)[0].verdict).toBe('required');
+  });
+
+  it('trip: the Japanese encephalitis age note only shows when the disease is in the result', () => {
+    const { t, v } = defaults('trip');
+    expect(t.run({ ...v, s1: 'india' }).note).toContain('Japanese encephalitis schedule');
+    expect(t.run({ ...v, s1: 'ghana' }).note).not.toContain('Japanese encephalitis');
+  });
+
+  it('the price list cited as a source is the one the prices come from', () => {
+    expect(params.sources.cdc_price_list.url).toBe(priceList.source_url);
   });
 
   it('the CDC table is complete', () => {

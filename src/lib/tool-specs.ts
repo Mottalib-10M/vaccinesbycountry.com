@@ -110,7 +110,7 @@ function tripOut(v: V): ToolOut {
       ],
       align: ['l', 'l', 'l', 'l', 'r'],
     },
-    note: `Levels from the CDC destination pages; age ${formatNumber(age, 0)} used for the Japanese encephalitis schedule. A list to take to a doctor, nurse or pharmacist, not medical advice.`,
+    note: `Levels from the CDC destination pages${items.some((m) => VAX_OF[m.disease] === 'je') ? `; age ${formatNumber(age, 0)} used for the Japanese encephalitis schedule` : ''}. A list to take to a doctor, nurse or pharmacist, not medical advice.`,
   };
 }
 
