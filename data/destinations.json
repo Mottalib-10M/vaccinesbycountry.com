@@ -2,19 +2,19 @@
  "source": "CDC Travelers' Health, destination pages (wwwnc.cdc.gov/travel/destinations)",
  "source_url": "https://wwwnc.cdc.gov/travel/destinations/list",
  "licence": "Public domain (U.S. federal government work). CDC asks for attribution, a non-endorsement disclaimer, no change to substantive content, and a note that the material is available free on cdc.gov: https://www.cdc.gov/other/agencymaterials.html",
- "retrieved_at": "2026-12-02",
+ "retrieved_at": "2027-01-01",
  "count": 242,
  "destinations": [
   {
    "slug": "afghanistan",
    "name": "Afghanistan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/afghanistan",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -269,12 +269,12 @@
    "slug": "algeria",
    "name": "Algeria",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/algeria",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -695,12 +695,12 @@
    "slug": "angola",
    "name": "Angola",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/angola",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -1498,8 +1498,14 @@
    "slug": "australia",
    "name": "Australia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/australia",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-09",
    "notices": [
+    {
+     "level": 2,
+     "title": "Global Polio",
+     "date": "2026-12-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -1569,6 +1575,15 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
+    },
+    "polio": {
+     "label": "Polio",
+     "text": [
+      "In Australia, poliovirus has been identified in the past year.",
+      "Travelers to Australia are at increased risk of exposure to poliovirus.",
+      "Vaccine recommendations: Adults traveling to Australia who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
+     ],
+     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -2097,12 +2112,12 @@
    "slug": "bangladesh",
    "name": "Bangladesh",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -2723,12 +2738,12 @@
    "slug": "benin",
    "name": "Benin",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -3115,12 +3130,12 @@
    "slug": "bolivia",
    "name": "Bolivia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bolivia",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -4137,13 +4152,19 @@
    "slug": "burkina-faso",
    "name": "Burkina Faso",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/burkina-faso",
-   "reviewed": "2026-11-09",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 2,
      "title": "Yellow Fever in Burkina Faso, Côte d’Ivoire, and Ghana",
      "date": "2026-11-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
+    },
+    {
+     "level": 1,
+     "title": "Global Dengue",
+     "date": "2026-12-16",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
      "level": 1,
@@ -4722,12 +4743,12 @@
    "slug": "cambodia",
    "name": "Cambodia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cambodia",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -4903,12 +4924,6 @@
    "reviewed": "2026-11-18",
    "notices": [
     {
-     "level": 2,
-     "title": "Global Polio",
-     "date": "2026-09-23",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
-    },
-    {
      "level": 1,
      "title": "Global Measles",
      "date": "2025-05-28",
@@ -5028,15 +5043,6 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
-    },
-    "polio": {
-     "label": "Polio",
-     "text": [
-      "In Cameroon, poliovirus has been identified in the past year.",
-      "Travelers to Cameroon are at increased risk of exposure to poliovirus.",
-      "Vaccine recommendations: Adults traveling to Cameroon who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
-     ],
-     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -5482,12 +5488,12 @@
    "slug": "central-african-republic",
    "name": "Central African Republic",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/central-african-republic",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -5650,24 +5656,24 @@
    "slug": "chad",
    "name": "Chad",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/chad",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -6311,7 +6317,7 @@
    "slug": "colombia",
    "name": "Colombia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/colombia",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 2,
@@ -6322,7 +6328,7 @@
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -7081,12 +7087,6 @@
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana"
     },
     {
-     "level": 2,
-     "title": "Global Polio",
-     "date": "2026-09-23",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
-    },
-    {
      "level": 1,
      "title": "Global Measles",
      "date": "2025-05-28",
@@ -7207,15 +7207,6 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
-    },
-    "polio": {
-     "label": "Polio",
-     "text": [
-      "In Côte d'Ivoire, poliovirus has been identified in the past year.",
-      "Travelers to Côte d'Ivoire are at increased risk of exposure to poliovirus.",
-      "Vaccine recommendations: Adults traveling to Côte d'Ivoire who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
-     ],
-     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -7359,12 +7350,18 @@
    "slug": "cuba",
    "name": "Cuba",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/cuba",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
+    {
+     "level": 2,
+     "title": "Chikungunya in Cuba",
+     "date": "2026-12-10",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-cuba"
+    },
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -7398,9 +7395,9 @@
     "chikungunya": {
      "label": "Chikungunya",
      "text": [
-      "All travelers should take steps to prevent mosquito bites. Chikungunya vaccination is generally not recommended. Travelers who wish to consider vaccination can visit “What to consider before traveling” on the chikungunya vaccines page to learn more."
+      "All travelers should take steps to prevent mosquito bites. Chikungunya vaccination is currently recommended for travelers to Cuba."
      ],
-     "level": "notRecommended"
+     "level": "some"
     },
     "hepA": {
      "label": "Hepatitis A",
@@ -7782,7 +7779,7 @@
    "slug": "democratic-republic-of-congo",
    "name": "Democratic Republic of the Congo",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/democratic-republic-of-congo",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 4,
@@ -7799,7 +7796,7 @@
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -8083,14 +8080,8 @@
    "slug": "djibouti",
    "name": "Djibouti",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/djibouti",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-08-25",
    "notices": [
-    {
-     "level": 2,
-     "title": "Global Polio",
-     "date": "2026-09-23",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
-    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -8198,15 +8189,6 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
-    },
-    "polio": {
-     "label": "Polio",
-     "text": [
-      "In Djibouti, poliovirus has been identified in the past year.",
-      "Travelers to Djibouti are at increased risk of exposure to poliovirus.",
-      "Vaccine recommendations: Adults traveling to Djibouti who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
-     ],
-     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -8731,12 +8713,12 @@
    "slug": "ecuador",
    "name": "Ecuador",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ecuador",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -9016,8 +8998,14 @@
    "slug": "el-salvador",
    "name": "El Salvador",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/el-salvador",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-12-16",
    "notices": [
+    {
+     "level": 1,
+     "title": "Global Dengue",
+     "date": "2026-12-16",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -9124,12 +9112,12 @@
    "slug": "united-kingdom",
    "name": "United Kingdom",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/united-kingdom",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -9792,12 +9780,12 @@
    "slug": "ethiopia",
    "name": "Ethiopia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -11043,12 +11031,12 @@
    "slug": "germany",
    "name": "Germany",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/germany",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -12186,12 +12174,12 @@
    "slug": "guinea",
    "name": "Guinea",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guinea",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-08",
    "notices": [
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -13349,8 +13337,14 @@
    "slug": "india",
    "name": "India",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/india",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-16",
    "notices": [
+    {
+     "level": 1,
+     "title": "Nipah Virus in India",
+     "date": "2026-12-16",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -14061,14 +14055,8 @@
    "slug": "israel",
    "name": "Israel, the West Bank and Gaza",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/israel",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-08-25",
    "notices": [
-    {
-     "level": 2,
-     "title": "Global Polio",
-     "date": "2026-09-23",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
-    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -14133,15 +14121,6 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
-    },
-    "polio": {
-     "label": "Polio",
-     "text": [
-      "In Israel, the West Bank and Gaza, poliovirus has been identified in the past year.",
-      "Travelers to Israel, the West Bank and Gaza are at increased risk of exposure to poliovirus.",
-      "Vaccine recommendations: Adults traveling to Israel, the West Bank and Gaza who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
-     ],
-     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -14635,19 +14614,19 @@
    "slug": "kenya",
    "name": "Kenya",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-16",
    "notices": [
     {
-     "level": 1,
-     "title": "Global Dengue",
-     "date": "2026-11-10",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
+     "level": 2,
+     "title": "Global Polio",
+     "date": "2026-12-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
-     "title": "Ebola Bundibugyo Virus Disease in Kenya",
-     "date": "2026-10-19",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/ebola-kenya"
+     "title": "Global Dengue",
+     "date": "2026-12-16",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
      "level": 1,
@@ -14771,6 +14750,15 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
+    },
+    "polio": {
+     "label": "Polio",
+     "text": [
+      "In Kenya, poliovirus has been identified in the past year.",
+      "Travelers to Kenya are at increased risk of exposure to poliovirus.",
+      "Vaccine recommendations: Adults traveling to Kenya who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
+     ],
+     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -15236,12 +15224,12 @@
    "slug": "laos",
    "name": "Laos",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/laos",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -15877,8 +15865,14 @@
    "slug": "libya",
    "name": "Libya",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/libya",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-09",
    "notices": [
+    {
+     "level": 2,
+     "title": "Global Polio",
+     "date": "2026-12-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -15943,6 +15937,15 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
+    },
+    "polio": {
+     "label": "Polio",
+     "text": [
+      "In Libya, poliovirus has been identified in the past year.",
+      "Travelers to Libya are at increased risk of exposure to poliovirus.",
+      "Vaccine recommendations: Adults traveling to Libya who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
+     ],
+     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -16411,8 +16414,14 @@
    "slug": "madagascar",
    "name": "Madagascar",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/madagascar",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-09",
    "notices": [
+    {
+     "level": 2,
+     "title": "Global Polio",
+     "date": "2026-12-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -16520,6 +16529,15 @@
       "Get your first monkeypox vaccine at least 6 weeks before traveling if you can, or as far as possible before travel if fewer than 6 weeks before you leave. Two doses of vaccine, given 4 weeks apart, are recommended. After completing your first and second vaccine doses it takes about 2 more weeks to get the best protection against monkeypox. Whether or not you've been vaccinated, continue to take steps to reduce your risk of getting monkeypox while you are away."
      ],
      "level": "some"
+    },
+    "polio": {
+     "label": "Polio",
+     "text": [
+      "In Madagascar, poliovirus has been identified in the past year.",
+      "Travelers to Madagascar are at increased risk of exposure to poliovirus.",
+      "Vaccine recommendations: Adults traveling to Madagascar who received a complete polio vaccination series as children may receive a single lifetime booster dose of inactivated polio vaccine; travelers who are unvaccinated or not fully vaccinated should receive a complete polio vaccination series before travel. Children who are not fully vaccinated will be considered for an accelerated vaccination schedule."
+     ],
+     "level": "consider"
     },
     "rabies": {
      "label": "Rabies",
@@ -16654,12 +16672,12 @@
    "slug": "malawi",
    "name": "Malawi",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malawi",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -16826,12 +16844,12 @@
    "slug": "malaysia",
    "name": "Malaysia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/malaysia",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -17117,18 +17135,18 @@
    "slug": "mali",
    "name": "Mali",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mali",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -17388,12 +17406,12 @@
    "slug": "marshall-islands",
    "name": "Marshall Islands",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/marshall-islands",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -17608,12 +17626,12 @@
    "slug": "mauritania",
    "name": "Mauritania",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mauritania",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-08",
    "notices": [
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -18039,12 +18057,12 @@
    "slug": "mexico",
    "name": "Mexico",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/mexico",
-   "reviewed": "2026-09-03",
+   "reviewed": "2026-12-10",
    "notices": [
     {
      "level": 1,
      "title": "Rocky Mountain Spotted Fever in Mexico",
-     "date": "2025-12-23",
+     "date": "2026-12-10",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/rmsf-mexico"
     },
     {
@@ -18811,8 +18829,14 @@
    "slug": "morocco",
    "name": "Morocco",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/morocco",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-08",
    "notices": [
+    {
+     "level": 1,
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -19065,12 +19089,12 @@
    "slug": "namibia",
    "name": "Namibia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/namibia",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -19974,18 +19998,18 @@
    "slug": "niger",
    "name": "Niger",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/niger",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -20149,18 +20173,18 @@
    "slug": "nigeria",
    "name": "Nigeria",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nigeria",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -21120,12 +21144,12 @@
    "slug": "pakistan",
    "name": "Pakistan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/pakistan",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -21410,7 +21434,7 @@
    "slug": "panama",
    "name": "Panama",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/panama",
-   "reviewed": "2026-11-17",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 2,
@@ -21421,7 +21445,7 @@
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -21483,8 +21507,7 @@
       "Transmission areas",
       "• The provinces of Bocas del Toro, Chiriquí, Colón, Darién, Panamá, Panamá Oeste, and Veraguas",
       "• The indigenous provinces (comarcas indígena) of Emberá, Kuna Yala (also spelled Guna Yala) and Ngäbe-Buglé",
-      "• Rare cases in other parts of the country",
-      "• No malaria transmission in the Canal Zone or in Panama City (the capital)",
+      "• Rare cases in other parts of the country, including Panama City (the capital) and the Panama Canal, and the provinces of Coclé, Herrera, and Los Santos",
       "Drug resistance",
       "• Chloroquine (east of the Panama Canal)",
       "Species",
@@ -21494,7 +21517,7 @@
       "• Darién, Emberá, Kuna Yala, and Panamá Provinces : Atovaquone-proguanil, doxycycline, mefloquine, primaquine, tafenoquine",
       "• Bocas del Toro, Chiriquí, Colón, Ngäbe-Buglé, Panamá Oeste, and Veraguas Provinces: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, primaquine, tafenoquine",
       "• All other areas with malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)",
-      "Updated April 23, 2025",
+      "Updated November 17, 2026",
       "See footnotes"
      ],
      "level": "prescription",
@@ -21502,8 +21525,7 @@
       "areas": [
        "The provinces of Bocas del Toro, Chiriquí, Colón, Darién, Panamá, Panamá Oeste, and Veraguas",
        "The indigenous provinces (comarcas indígena) of Emberá, Kuna Yala (also spelled Guna Yala) and Ngäbe-Buglé",
-       "Rare cases in other parts of the country",
-       "No malaria transmission in the Canal Zone or in Panama City (the capital)"
+       "Rare cases in other parts of the country, including Panama City (the capital) and the Panama Canal, and the provinces of Coclé, Herrera, and Los Santos"
       ],
       "resistance": [
        "Chloroquine (east of the Panama Canal)"
@@ -21517,7 +21539,7 @@
        "Bocas del Toro, Chiriquí, Colón, Ngäbe-Buglé, Panamá Oeste, and Veraguas Provinces: Atovaquone-proguanil, chloroquine, doxycycline, mefloquine, primaquine, tafenoquine",
        "All other areas with malaria transmission: No chemoprophylaxis recommended (insect bite precautions and mosquito avoidance only)"
       ],
-      "updated": "2025-04-23"
+      "updated": "2026-11-17"
      }
     },
     "measles": {
@@ -21583,12 +21605,12 @@
    "slug": "papua-new-guinea",
    "name": "Papua New Guinea",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/papua-new-guinea",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -21881,12 +21903,12 @@
    "slug": "peru",
    "name": "Peru",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/peru",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -24583,19 +24605,19 @@
    "slug": "senegal",
    "name": "Senegal",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/senegal",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-08",
    "notices": [
+    {
+     "level": 1,
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
+    },
     {
      "level": 1,
      "title": "Multidrug-Resistant Typhoid Fever in Senegal",
      "date": "2026-11-18",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/mdr-typhoid-senegal"
-    },
-    {
-     "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
      "level": 1,
@@ -25782,18 +25804,18 @@
    "slug": "somalia",
    "name": "Somalia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/somalia",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
-     "title": "Diphtheria in Sub-Saharan Africa",
-     "date": "2026-08-25",
+     "title": "Diphtheria in Africa",
+     "date": "2026-12-08",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/diphtheria-sub-saharan-africa"
     },
     {
@@ -26392,19 +26414,19 @@
    "slug": "south-sudan",
    "name": "South Sudan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/south-sudan",
-   "reviewed": "2026-11-25",
+   "reviewed": "2026-12-09",
    "notices": [
+    {
+     "level": 2,
+     "title": "Global Polio",
+     "date": "2026-12-09",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
+    },
     {
      "level": 2,
      "title": "Yellow Fever in the Republic of South Sudan",
      "date": "2026-11-25",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-south-sudan"
-    },
-    {
-     "level": 2,
-     "title": "Global Polio",
-     "date": "2026-09-23",
-     "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
      "level": 1,
@@ -26788,12 +26810,12 @@
    "slug": "sudan",
    "name": "Sudan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/sudan",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -27438,7 +27460,7 @@
    "slug": "taiwan",
    "name": "Taiwan",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/taiwan",
-   "reviewed": "2026-08-25",
+   "reviewed": "2026-12-22",
    "notices": [
     {
      "level": 1,
@@ -27657,12 +27679,12 @@
    "slug": "tanzania",
    "name": "Tanzania",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania",
-   "reviewed": "2026-11-18",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -28236,12 +28258,12 @@
    "slug": "togo",
    "name": "Togo",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -29519,12 +29541,12 @@
    "slug": "vanuatu",
    "name": "Vanuatu",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vanuatu",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-16",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -29663,8 +29685,14 @@
    "slug": "venezuela",
    "name": "Venezuela",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/venezuela",
-   "reviewed": "2026-11-17",
+   "reviewed": "2026-12-02",
    "notices": [
+    {
+     "level": 2,
+     "title": "Yellow Fever in Venezuela",
+     "date": "2026-12-02",
+     "url": "https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-venezuela"
+    },
     {
      "level": 1,
      "title": "Global Measles",
@@ -29821,12 +29849,12 @@
    "slug": "vietnam",
    "name": "Vietnam",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/vietnam",
-   "reviewed": "2026-11-10",
+   "reviewed": "2026-12-22",
    "notices": [
     {
      "level": 1,
      "title": "Global Dengue",
-     "date": "2026-11-10",
+     "date": "2026-12-16",
      "url": "https://wwwnc.cdc.gov/travel/notices/level1/dengue-global"
     },
     {
@@ -30101,12 +30129,12 @@
    "slug": "yemen",
    "name": "Yemen",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/yemen",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
@@ -30269,12 +30297,12 @@
    "slug": "zambia",
    "name": "Zambia",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zambia",
-   "reviewed": "2026-09-23",
+   "reviewed": "2026-12-09",
    "notices": [
     {
      "level": 2,
      "title": "Global Polio",
-     "date": "2026-09-23",
+     "date": "2026-12-09",
      "url": "https://wwwnc.cdc.gov/travel/notices/level2/global-polio"
     },
     {
